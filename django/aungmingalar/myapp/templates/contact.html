@@ -1,0 +1,29 @@
+<section class="contact-imfo-box">
+  <div class="container">
+    {% for contact in Contact %}
+    <div class="row">
+      <div class="col-md-4">
+        <i class="fa fa-volume-control-phone"></i>
+        <div class="overflow-hidden">
+          <h4>Phone</h4>
+          <p class="lead">{{ contact.phone }}</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <i class="fa fa-envelope"></i>
+        <div class="overflow-hidden">
+          <h4>Email</h4>
+          <p class="lead">{{ contacat.email }}</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <i class="fa fa-map-marker"></i>
+        <div class="overflow-hidden">
+          <h4>Address</h4>
+          <p class="lead">{{ contact.address }}</p>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
